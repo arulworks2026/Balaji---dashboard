@@ -1,0 +1,51 @@
+# ─── Dependencies ─────────────────────────────────────────────────────────────
+node_modules/
+.pnpm-store/
+.yarn/
+
+# ─── Build outputs ────────────────────────────────────────────────────────────
+.next/
+out/
+dist/
+build/
+
+# ─── TypeScript ───────────────────────────────────────────────────────────────
+*.tsbuildinfo
+
+# ─── Environment & Secrets ────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+!.env.example
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Testing & Coverage ───────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ─── OS & Editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# ─── IDEs & AI Tools ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.claude/
+.windsurf/
+.cursor/
+
+# ─── Misc ─────────────────────────────────────────────────────────────────────
+*.pem
+.cache/
+tmp/
